@@ -340,7 +340,7 @@ int RunMain(int argc, char **argv) {
     config.module =
         moderngekko::ModuleSource::DynamicPath(std::move(module_path));
 
-#if defined(__linux__) || defined(_WIN32)
+#if defined(__linux__) || defined(_WIN32) || defined(__APPLE__)
   if (!config.headless && config.graphics.backend.empty())
     config.graphics.backend = "Vulkan";
 #endif
