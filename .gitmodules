@@ -1,5 +1,5 @@
 [submodule "vendor/dolphin"]
 	path = vendor/dolphin
-	url = https://github.com/ExpansionPak/RecompCore.git
-	branch = moderngekko-vendor
+	url = https://github.com/Qilin1066/RecompCore.git
+	branch = workspace-sync/vulkan-runtime
 	shallow = true
